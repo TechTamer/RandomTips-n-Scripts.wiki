@@ -15,7 +15,9 @@ I'd also install VS Code and 4k wall papers
 
 # now update software
 sudo apt-get update
+
 sudo apt-get upgrade
+
 sudo apt-get autoremove
 
 # finally, reboot
