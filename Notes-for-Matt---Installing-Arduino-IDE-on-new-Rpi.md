@@ -11,6 +11,7 @@ set to use unitied states settings
 # preferences > Rasperry Pi Config
 change hostname
 Interfaces, enable ssh, vnc, spi, i2c, serial port
+I'd also install VS Code and 4k wall papers
 
 # now update software
 sudo apt-get update
@@ -36,4 +37,11 @@ accept license
 more about how to use teamviewer when we need to use it (if at all)
 
 ## Now, let's install are more current arduino ide that the rpi default
-# 
+# oh, it turns out that arduino is back in debian apt
+apt search arduino
+# oh looky there... version 2!
+sudo apt install arduino
+
+# and for good taste and a refreshing mouth-feel, reboot
+sudo reboot
+
