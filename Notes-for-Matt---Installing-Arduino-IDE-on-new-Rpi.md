@@ -24,11 +24,17 @@ sudo reboot
 ## After reboot, install teamviewer
 # basically stolen from https://vitux.com/how-to-install-teamviewer-on-ubuntu/
 cd /tmp
+
 wget https://download.teamviewer.com/download/linux/signature/TeamViewer2017.asc
+
 sudo apt-key add TeamViewer2017.asc 
+
 sudo sh -c 'echo "deb http://linux.teamviewer.com/deb stable main" >> /etc/apt/sources.list.d/teamviewer.list'
+
 sudo apt update
+
 sudo apt install teamviewer
+
 ## if it asks to keep current version or update - update (which I think it "Y")
 # Now teamviewer is a program you can start via Menu > Internet > TeamViewer
 start teamviewer
